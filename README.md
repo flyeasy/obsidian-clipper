@@ -1,7 +1,7 @@
 # Obsidian Clipper Skill
 
 [![ClawHub](https://img.shields.io/badge/ClawHub-obsidian--clipper-blue)](https://clawhub.com/skills/obsidian-clipper)
-[![GitHub Stars](https://img.shields.io/github/stars/flyasy/obsidian-clipper?style=social)](https://github.com/flyasy/obsidian-clipper)
+[![GitHub Stars](https://img.shields.io/github/stars/flyeasy/obsidian-clipper?style=social)](https://github.com/flyeasy/obsidian-clipper)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 📌 Save web content to Obsidian with automatic classification and smart naming.
@@ -26,7 +26,7 @@ clawhub install obsidian-clipper
 ### Manual Installation
 
 ```bash
-git clone https://github.com/flyasy/obsidian-clipper.git ~/.openclaw/skills/obsidian-clipper
+git clone https://github.com/flyeasy/obsidian-clipper.git ~/.openclaw/skills/obsidian-clipper
 ```
 
 ## Usage
@@ -148,7 +148,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 **Lucien L**
 
-- GitHub: [@flyasy](https://github.com/flyasy)
+- GitHub: [@flyeasy](https://github.com/flyeasy)
 - ClawHub: [obsidian-clipper](https://clawhub.com/skills/obsidian-clipper)
 
 ## Acknowledgments
