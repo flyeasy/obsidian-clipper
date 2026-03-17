@@ -1,0 +1,31 @@
+{
+  "name": "obsidian-clipper",
+  "version": "1.0.0",
+  "description": "Save web content to Obsidian with auto-classification and smart naming",
+  "author": "Lucien L",
+  "license": "MIT",
+  "homepage": "https://github.com/lucienliuzz/obsidian-clipper",
+  "repository": "https://github.com/lucienliuzz/obsidian-clipper",
+  "keywords": [
+    "obsidian",
+    "clipper",
+    "web-scraping",
+    "content-management",
+    "小红书",
+    "youtube",
+    "知乎",
+    "xiaohongshu"
+  ],
+  "category": "productivity",
+  "requires": {
+    "tools": ["web_fetch", "web_search", "write"],
+    "bins": ["obsidian-cli"]
+  },
+  "triggers": [
+    "收藏",
+    "保存到obsidian",
+    "归档",
+    "clip",
+    "save to obsidian"
+  ]
+}

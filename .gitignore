@@ -1,0 +1,26 @@
+# Git ignore for Obsidian Clipper Skill
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+*.suo
+
+# Node modules (if any)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.skill
+
+# Test files
+test/
+tests/
+*.test.js
