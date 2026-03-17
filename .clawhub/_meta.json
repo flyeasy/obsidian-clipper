@@ -4,8 +4,8 @@
   "description": "Save web content to Obsidian with auto-classification and smart naming",
   "author": "Lucien L",
   "license": "MIT",
-  "homepage": "https://github.com/lucienliuzz/obsidian-clipper",
-  "repository": "https://github.com/lucienliuzz/obsidian-clipper",
+  "homepage": "https://github.com/flyasy/obsidian-clipper",
+  "repository": "https://github.com/flyasy/obsidian-clipper",
   "keywords": [
     "obsidian",
     "clipper",
